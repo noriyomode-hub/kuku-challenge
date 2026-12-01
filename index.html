@@ -369,7 +369,6 @@ let mistakes=[];
 let currentInput="";
 let startTime;
 let timer;    
-let finalSec = 0;
 let retryMode=false;
 let currentGroup=[];
 let perfectClear=false;    
@@ -514,11 +513,7 @@ answer:q.answer
 }
 
 currentInput="";
-if(currentIndex === questions.length - 1){
-  finalSec = Math.floor(
-    (Date.now() - startTime) / 1000
-  );
-}
+
     
 currentIndex++;
 
@@ -606,7 +601,11 @@ document.getElementById("game").style.display =
 document.getElementById("result").style.display =
 "block";
 
-let sec =finalsec;
+let sec =
+Math.floor(
+  (Date.now()-startTime)/1000
+);
+    
 
 
 let m=Math.floor(sec/60);
