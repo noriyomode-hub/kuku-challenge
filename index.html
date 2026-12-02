@@ -654,7 +654,9 @@ document.getElementById("resultDate").textContent =
 today.getFullYear()+"年"+
 (today.getMonth()+1)+"月"+
 today.getDate()+"日";
-
+String(today.getHours()).padStart(2,"0")+":"+
+  String(today.getMinutes()).padStart(2,"0");
+    
 let rankText="";
 let rankClass="";
 
