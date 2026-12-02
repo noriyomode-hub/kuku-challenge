@@ -617,13 +617,21 @@ Math.floor(
 
 let m=Math.floor(sec/60);
 let s=sec%60;
-if(!retryMode){
+if(retryMode){
 
-document.getElementById("finalTime").textContent =
-m+"分"+String(s).padStart(2,"0")+"秒";
+document.getElementById("finalTime").textContent = "";
 
-document.getElementById("finalCorrect").textContent =
-correctCount+" / 27★";
+  document.getElementById("finalCorrect").textContent = "";
+
+}
+else{
+
+  document.getElementById("finalTime").textContent =
+  m+"分"+String(s).padStart(2,"0")+"秒";
+
+  document.getElementById("finalCorrect").textContent =
+  correctCount+" / 27";
+    
 }
 let today=new Date();
 
