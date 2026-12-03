@@ -648,7 +648,7 @@ else{
 (retryMode ? "27 / 27★" : correctCount+" / 27★");
     
 }
-if(!retryMode && mistakes.length===0){
+if(!retryMode && correctCount===questions.length){
     document.getElementById("timeArea").style.display="block";
 }
 else{
