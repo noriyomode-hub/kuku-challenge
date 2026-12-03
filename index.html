@@ -324,7 +324,7 @@ onclick="checkAnswer()">
 
 <h2 id="resultDate"></h2>
 
-<p style="font-size:40px;">
+<p id="timeArea" style="font-size:40px;">
 タイム：
 <span id="finalTime"></span>
 </p>
@@ -620,9 +620,8 @@ document.getElementById("result").style.display =
 "block";
 if(retryMode){
 
-  document.getElementById("finalTime").textContent = "";
-
-  
+    document.getElementById("finalTime").textContent = "";
+    document.getElementById("timeArea").style.display = "none";
 
 }
     
@@ -648,6 +647,12 @@ else{
   document.getElementById("finalCorrect").textContent =
 (retryMode ? "27 / 27★" : correctCount+" / 27★");
     
+}
+if(!retryMode && correctCount===27){
+    document.getElementById("timeArea").style.display="block";
+}
+else{
+    document.getElementById("timeArea").style.display="none";
 }
 let today=new Date();
 
