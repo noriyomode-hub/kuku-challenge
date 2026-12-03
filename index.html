@@ -559,10 +559,10 @@ Math.floor(
 let m=Math.floor(sec/60);
 let s=sec%60;
 
-
-
 document.getElementById("finalCorrect").textContent =
-correctCount+" / 27";
+(retryMode ? "27 / 27★" : correctCount+" / 27★");
+
+
 /* ★重ならないように修正 */
 document.getElementById("rank").innerHTML =
 "まちがえた問題を<br>やりなおそう";
