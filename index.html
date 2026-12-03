@@ -646,7 +646,7 @@ else{
   m+"分"+String(s).padStart(2,"0")+"秒";
 
   document.getElementById("finalCorrect").textContent =
-  correctCount+" / 27🎵";
+(retryMode ? "27 / 27★" : correctCount+" / 27★");
     
 }
 let today=new Date();
