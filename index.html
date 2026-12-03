@@ -717,10 +717,9 @@ document.getElementById("actionArea").innerHTML =
 <button
 class="actionBtn"
 onclick="restartGame()">
-メニューにもどる
+${retryMode ? "つぎこそ全問正かい！　メニューにもどる" : "メニューにもどる"}
 </button>
 `;
-
 }
 
 function restartGame(){
