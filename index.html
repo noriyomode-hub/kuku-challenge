@@ -438,7 +438,11 @@ function showQuestion(){
 if(currentIndex>=questions.length){
 
 if(retryMode){
-showFinalResult();
+if(mistakes.length > 0){
+    showRetryList();
+  }else{
+    showFinalResult();
+  }
 }else{
 if(mistakes.length>0){
 perfectClear=false;
