@@ -660,47 +660,22 @@ String(today.getHours()).padStart(2,"0")+":"+
     
 let rankText="";
 let rankClass="";
+if(retryMode){
 
-if(sec<=60){
-
-rankText="🌈 九九マスター 🌈";
-rankClass="master";
-if(correctCount === 27){
-document.getElementById("rabbitCelebration")
-.style.display="block";
-
-}
-}
-else if(sec<=90){
-
-rankText="🎉 おみごと！ 🎉";
-rankClass="good";
-if(perfectClear){
-document.getElementById("rabbitCelebration")
-.style.display="block";
-
-}
-}    
-else if(sec<=120){
-
-rankText="😊 よくできました！";
-
-}
-else if(sec<=180){
-
-rankText="👍 がんばったね！";
+    rankText="👍 がんばったね！<br>またチャレンジしてね！";
 
 }
 else{
 
-rankText="またチャレンジしてね！";
+    rankText="🎉 おみごと！ 🎉";
 
 }
+
 
 let rank =
 document.getElementById("rank");
 
-rank.textContent=rankText;
+rank.innerHTML=rankText;
 rank.className=rankClass;
 
 document.getElementById("mistakes").innerHTML =
