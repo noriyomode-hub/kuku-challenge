@@ -648,11 +648,11 @@ else{
 (retryMode ? "27 / 27★" : correctCount+" / 27★");
     
 }
-if(!retryMode && correctCount===questions.length){
-    document.getElementById("timeArea").style.display="block";
+if(!retryMode && mistakes.length === 0){
+    document.getElementById("timeArea").style.display = "block";
 }
 else{
-    document.getElementById("timeArea").style.display="none";
+    document.getElementById("timeArea").style.display = "none";
 }
 let today=new Date();
 
